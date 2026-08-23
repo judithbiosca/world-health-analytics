@@ -1,6 +1,6 @@
 # 🌍⚕️ World Health Analytics — TFM Data Analytics
 
-Proyecto de análisis de datos y técnicas de ML para el análisis global de mortalidad, esperanza de vida y factores socioeconómicos (2000–2019) en 191 países, con el EDA correspondiente, correlaciones, clustering, regresión e interpretabilidad SHAP para generar recomendaciones de políticas de salud pública orientadas a la WHO.
+Proyecto de análisis de datos y modelado predictivo con técnicas de machine learning (clustering, regresión y explicabilidad con SHAP) para el análisis global de mortalidad, esperanza de vida y factores socioeconómicos (2000–2019) en 191 países, con el EDA correspondiente, correlaciones, clustering, regresión e interpretabilidad SHAP para generar recomendaciones de políticas de salud pública orientadas a la WHO.
 
 **Fuente de datos:** [Our World in Data](https://ourworldindata.org/) — Universidad de Oxford / Global Change Data Lab
 
